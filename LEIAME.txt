@@ -1,0 +1,29 @@
+FÊNIX | GARAGEM — v1.3 (09/12/2026)
+Aplicativo pessoal de controle de veículos por placa. Segue o Livro das Regras v6.8 e o FenixCore v6.8.
+
+COMO PUBLICAR
+1. Suba o conteúdo desta pasta no repositório do app (ex.: Fenix-Garagem), mantendo a estrutura.
+2. Ative o GitHub Pages. No celular, abra o endereço e use "Adicionar à tela inicial".
+3. No primeiro acesso é preciso internet: o app carrega o fenix-core.js do Fênix-Core e guarda uma cópia para uso offline.
+
+ESTRUTURA (regra 78 do Livro das Regras)
+index.html, manifest.json, sw.js, LEIAME.txt  -> raiz
+Icon/      -> ícones do app (oficial do Garagem)
+MD/        -> manual em Markdown (com os prints)
+DOC/       -> manual em PDF
+versoes/   -> cópia com a versão no nome (fenix-garagem-v1.3.html), histórico
+
+NOVIDADES DA v1.3
+- Login por e-mail e senha (e Google, quando a licença liberar), primeiro acesso e tela de abertura no padrão Fênix.
+- Dados sincronizados na nuvem entre aparelhos (Firestore), com indicador de conexão.
+- Tabela FIPE no cadastro do veículo, tema escuro oficial, Sobre, Ajuda com manual e PDF, lembrete de backup.
+- Formulários reorganizados (rótulo acima do campo), inclusive em tela larga.
+
+FIRESTORE
+Os dados ficam em dados_pessoais/{uid}/fenix-garagem/... Publique no Firebase uma regra que permita cada usuário ler e gravar apenas o próprio caminho dados_pessoais/{uid}/**.
+Os arquivos (cópias de documentos / PDFs) ficam SÓ no aparelho e não sincronizam; use o backup.
+
+SE O NÚCLEO NÃO CARREGAR
+A tela de login oferece "Abrir só neste aparelho" (sem nuvem).
+
+VERSÃO DE VOLTA: v1.2 (versoes/fenix-garagem-v1.2.html).
