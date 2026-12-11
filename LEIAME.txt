@@ -1,4 +1,4 @@
-FÊNIX | GARAGEM — v1.4 (11/12/2026)
+FÊNIX | GARAGEM — v1.5 (11/12/2026)
 Aplicativo pessoal de controle de veículos por placa. Segue o Livro das Regras v6.8 e o FenixCore v6.8.
 
 COMO PUBLICAR
@@ -11,7 +11,15 @@ index.html, manifest.json, sw.js, LEIAME.txt  -> raiz
 Icon/      -> ícones do app (oficial do Garagem)
 MD/        -> manual em Markdown (com os prints)
 DOC/       -> manual em PDF
-versoes/   -> cópia com a versão no nome (fenix-garagem-v1.4.html), histórico
+versoes/   -> cópia com a versão no nome (fenix-garagem-v1.5.html), histórico
+
+NOVIDADES DA v1.5
+- Veículo Flex (gasolina/etanol): combustível escolhido a cada abastecimento; km/l sem misturar combustíveis; comparativo gasolina x etanol (regra dos 70%).
+- UF e município em campos próprios (lista de municípios do IBGE); cadastros antigos são separados sozinhos.
+- Previsão de data das manutenções pela média de km por dia.
+- Multas (pontos, vencimento, paga) e Sinistro/acidente (B.O., franquia, ressarcido); alertas de multa.
+- Habilitação (CNH): validade, categoria e alerta no painel.
+- Arquivos dos documentos (até 8 MB) sincronizam pela nuvem, gravados em pedaços de 500 mil caracteres no mesmo caminho dados_pessoais/{uid}/fenix-garagem (não usa Storage; as mesmas regras do Firestore servem).
 
 NOVIDADES DA v1.4
 - Saída protegida (regra 71): perguntar antes de fechar formulário com alterações, Voltar do celular e fechar a aba; Voltar na tela inicial pergunta Sair do app?
@@ -25,9 +33,9 @@ NOVIDADES DA v1.3
 
 FIRESTORE
 Os dados ficam em dados_pessoais/{uid}/fenix-garagem/... Publique no Firebase uma regra que permita cada usuário ler e gravar apenas o próprio caminho dados_pessoais/{uid}/**.
-Os arquivos (cópias de documentos / PDFs) ficam SÓ no aparelho e não sincronizam; use o backup.
+Arquivos de documentos acima de 8 MB ficam só no aparelho; use o backup. Atenção: arquivos na nuvem consomem a cota do Firestore (leituras/gravações/armazenamento).
 
 SE O NÚCLEO NÃO CARREGAR
 A tela de login oferece "Abrir só neste aparelho" (sem nuvem).
 
-VERSÃO DE VOLTA: v1.3 (versoes/fenix-garagem-v1.3.html).
+VERSÃO DE VOLTA: v1.4 (versoes/fenix-garagem-v1.4.html).

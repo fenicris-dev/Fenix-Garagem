@@ -1,4 +1,4 @@
-const V='fenix-garagem-v1.4';
+const V='fenix-garagem-v1.5';
 const ARQ=['./','./index.html','./manifest.json','./Icon/Fenix_Garagem_192.png','./Icon/Fenix_Garagem_512.png','./Icon/Fenix_Garagem_maskable_512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(ARQ)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
