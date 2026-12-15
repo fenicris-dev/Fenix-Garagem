@@ -1,4 +1,4 @@
-FÊNIX | GARAGEM — v1.9 (13/12/2026)
+FÊNIX | GARAGEM — v2.2 (15/12/2026)
 Aplicativo pessoal de controle de veículos por placa. Segue o Livro das Regras v6.8 e o FenixCore v6.8.
 
 COMO PUBLICAR
@@ -11,7 +11,23 @@ index.html, manifest.json, sw.js, LEIAME.txt  -> raiz
 Icon/      -> ícones do app (oficial do Garagem)
 MD/        -> manual em Markdown (com os prints)
 DOC/       -> manual em PDF
-versoes/   -> cópia com a versão no nome (fenix-garagem-v1.9.html), histórico
+versoes/   -> cópia com a versão no nome (fenix-garagem-v2.2.html), histórico
+
+NOVIDADES DA v2.2
+- Fotos na vistoria da locacao: ate 8 na entrega e 8 na devolucao (JPG, PNG, WebP; reduzidas automaticamente), galeria e anexo no contrato em PDF. Seguem para a nuvem em partes, como os comprovantes.
+- Cobranca de multas e sinistros do periodo do locatario: A cobrar, Cobrada, Paga; mensagem pronta (WhatsApp ou copiar); recebimento lancado como receita (Reembolso do locatario); alerta enquanto nao cobrada; desfazer com confirmacao.
+- Nenhuma mudanca no banco local (continua na versao 5). Para voltar a v2.1, use versoes/fenix-garagem-v2.1.html (as fotos e cobrancas feitas na v2.2 ficam guardadas, mas nao aparecem nela).
+
+NOVIDADES DA v2.1
+- Uso do veiculo por periodo: Particular, Aplicativo, Locado a terceiro ou Outro uso profissional; muda quando quiser e volta a particular, com historico.
+- Receitas (ganhos de aplicativo, aluguel, caucao) e resultado automatico por periodo: receitas, custos, lucro, lucro por dia e por km, com e sem parcelas.
+- Locacao: locatario, valor e periodicidade, caucao, esperado x recebido (alerta de atraso), multas e sinistros do periodo marcados para cobranca, devolucao, contrato em PDF com vistoria de entrega.
+- Alertas de seguro e licenca do uso profissional; resultado do mes no Painel; Relatorios por veiculo e por plataforma; CSV de receitas e usos.
+- O banco local passa para a versao 5 (armazens de usos e receitas); os dados da v2.0 sao mantidos. Para voltar a v2.0, use versoes/fenix-garagem-v2.0.html (usos e receitas cadastrados na v2.1 nao aparecem nela).
+
+NOVIDADES DA v2.0
+- Locais de compra: botão lupa ao lado do CNPJ para pesquisar manualmente (além da pesquisa automática). Se falhar, o app explica o motivo: sem conexão, limite de consultas ou CNPJ não encontrado.
+- Para voltar à v1.9, use versoes/fenix-garagem-v1.9.html.
 
 NOVIDADES DA v1.9
 - Locais de compra (Mais -> Locais de compra): postos, autopeças, oficinas, lojas de pneus e distribuidores. Digitando o CNPJ, o app preenche razão social, telefone e endereço (CEP, rua, bairro, cidade, UF) pelo FenixCore (regras 84 e 85); tudo editável.
