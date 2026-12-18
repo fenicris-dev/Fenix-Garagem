@@ -1,18 +1,95 @@
-Fênix | Fluxo de Caixa — v3.5 (16/12/2026)
+FÊNIX | GARAGEM — v2.4 (18/12/2026)
+Aplicativo pessoal de controle de veículos por placa. Segue o Livro das Regras v6.8 e o FenixCore v6.8.
 
-v3.2: caixinha dentro de uma conta (saldo livre por conta), receber/transferir direto para caixinha, mover entre caixinhas e bancos, Investimentos (ouro, dólar, cripto, FIIs, renda fixa; onde está cada ativo), patrimônio total; versão dos dados 4 (atualize todos os aparelhos juntos; confira o firestore.rules para as tabelas ativos e inv_movs). v3.1: quitar dívidas (bola de neve x avalanche), relatório mensal imprimível, extrato ao contrário, avisos das caixinhas, mesclagem de planos/vales. v3.0: caixinhas (reservam saldo sem tirar da conta), saldo livre, fundo de reserva em meses de custo, aposentadoria (N salários, valor nominal), caixa de impostos, divisão de recebimentos, patrimônio e teste sem receita; versão dos dados 3 (atualize todos os aparelhos juntos; confira o firestore.rules para as tabelas caixinhas e caixinha_movs). v2.9: vários aparelhos (pagamentos simultâneos somados, aviso Conferir, versão dos dados, pendências e Sincronizar agora), apagar dados em dois níveis com backup e propagação, excluir conta limpa a nuvem. v2.8: todos os planos juntos, receitas do plano em 3 modos (só vinculados por padrão), alerta de meta do dia por horário, menu em seções. v2.7: meta de receita e faturamento necessário, variáveis acima do estimado, comparar prazos e planos, gráfico do saldo. v2.6: Planos e ponto de equilíbrio. v2.5: cobertura do caixa, pagar fatura, limite compartilhado, importar fatura, contratos, estimado × real. v2.4: tipos de cartão (crédito, débito, vale), apelido e finalidade, distribuição da dívida atual, próximos vencimentos e qual cartão usar. v2.3: limite do cartão (limite, vencimento, melhor dia, dívida atual). v2.2: bandeira do cartão e correção do quadro claro no tema escuro. v2.1: corrige texto amarelo ilegível no tema escuro. v2.0: Empréstimo no cartão. v1.9: instalável no Android (PWA) e offline.
-v3.3: Atualizar cotações numa tela só, cotação pela internet (opcional, desligada), moeda estrangeira (cotado em dólar), evolução, alocação-alvo, Ganhos do ano (apoio, não é o cálculo oficial) e Pessoal/Empresa. Esquema de dados 5: atualize todos os aparelhos juntos.
-v3.4: rendimento programado, meta de patrimônio, retiradas da empresa no relatório, escopo do plano editável, restaurar backup com comparação. Esquema de dados 6: atualize todos os aparelhos juntos.
-v3.5: Maiores parcelamentos (cartões de crédito, com parcelas que faltam e mês de quitação) e compromissos fora do cartão acima de um valor mensal configurável (aluguel, financiamento). Sem mudança no esquema de dados.
-Para publicar (GitHub Pages), coloque JUNTOS na raiz do repositório:
-  index.html            (renomeie fenix-fluxo-de-caixa-v3.5.html)
-  manifest.webmanifest
-  sw.js
-  Icon/                 (icon-192, icon-512, icon-maskable-512, apple-touch-icon, favicon-64)
-Exige https. Na primeira abertura é preciso internet (guarda o app e o Fênix Core); depois abre offline.
-Android/Chrome: menu ⋮ > Instalar app. iPhone/Safari: Compartilhar > Adicionar à Tela de Início.
-Ao publicar versão nova, o sw.js muda de versão sozinho (cache fenix-fluxo-de-caixa-v3.5).
+COMO PUBLICAR
+1. Suba o conteúdo desta pasta no repositório do app (ex.: Fenix-Garagem), mantendo a estrutura.
+2. Ative o GitHub Pages. No celular, abra o endereço e use "Adicionar à tela inicial".
+3. No primeiro acesso é preciso internet: o app carrega o fenix-core.js do Fênix-Core e guarda uma cópia para uso offline.
 
-Arquivos: app (.html), manual (.pdf/.md), changelog (.md), manifest.webmanifest, sw.js, Icon/, zip com tudo.
+ESTRUTURA (regra 78 do Livro das Regras)
+index.html, manifest.json, sw.js, LEIAME.txt  -> raiz
+Icon/      -> ícones do app (oficial do Garagem)
+MD/        -> manual em Markdown (com os prints)
+DOC/       -> manual em PDF
+versoes/   -> cópia com a versão no nome (fenix-garagem-v2.4.html), histórico
 
-ATENÇÃO v2.9: o documento único "base" da nuvem deixou de ser usado (agora é dados_app). Abra primeiro o aparelho com os dados mais completos e atualize todos os aparelhos juntos. Confira se o firestore.rules aceita as tabelas dados_app e planos.
+NOVIDADES DA v2.4
+- Seguro do veiculo: seguradora/associacao, modalidade, apolice, vigencia, valor e parcelas, franquia, telefones de emergencia (ligam com um toque), site, app, corretor, contrato e recibos arquivados, pagamentos, proposta de renovacao editavel e alertas. Entra como despesa fixa (rateada pelos dias de vigencia) no gasto do mes e no resultado.
+- Cartao do mes no veiculo: receitas por fonte, despesas (com seguro) e resultado, mes a mes. Receita de Servico particular conta so a parte que cabe ao veiculo (sugestao por km x custo por km).
+- Caixinhas por veiculo: Manutencao e Troca de veiculo, com meta, aporte mensal, % de cada receita, guardar/retirar e sugestoes.
+- Banco local passou para a versao 6 (novas colecoes seguros e caixas). Voltar para a v2.3 nao e recomendado depois de usar os novos recursos (os dados novos ficam guardados, mas nao aparecem la).
+
+NOVIDADES DA v2.3
+- Formatacao automatica em todos os campos de valor, como pede o Livro das Regras: dinheiro (R$ 1.234,56, regra de digitos do Livro), percentual (%), preco do litro com 3 casas, litros e quantidades com virgula, KM com ponto de milhar, inteiros. Vale para abastecimento, manutencao, despesas, estoque, aquisicao/financiamento, pneus, locacao, receitas e cobrancas.
+- Nenhuma mudanca no banco local (continua na versao 5). Para voltar a v2.2, use versoes/fenix-garagem-v2.2.html.
+
+NOVIDADES DA v2.2
+- Fotos na vistoria da locacao: ate 8 na entrega e 8 na devolucao (JPG, PNG, WebP; reduzidas automaticamente), galeria e anexo no contrato em PDF. Seguem para a nuvem em partes, como os comprovantes.
+- Cobranca de multas e sinistros do periodo do locatario: A cobrar, Cobrada, Paga; mensagem pronta (WhatsApp ou copiar); recebimento lancado como receita (Reembolso do locatario); alerta enquanto nao cobrada; desfazer com confirmacao.
+- Nenhuma mudanca no banco local (continua na versao 5). Para voltar a v2.1, use versoes/fenix-garagem-v2.1.html (as fotos e cobrancas feitas na v2.2 ficam guardadas, mas nao aparecem nela).
+
+NOVIDADES DA v2.1
+- Uso do veiculo por periodo: Particular, Aplicativo, Locado a terceiro ou Outro uso profissional; muda quando quiser e volta a particular, com historico.
+- Receitas (ganhos de aplicativo, aluguel, caucao) e resultado automatico por periodo: receitas, custos, lucro, lucro por dia e por km, com e sem parcelas.
+- Locacao: locatario, valor e periodicidade, caucao, esperado x recebido (alerta de atraso), multas e sinistros do periodo marcados para cobranca, devolucao, contrato em PDF com vistoria de entrega.
+- Alertas de seguro e licenca do uso profissional; resultado do mes no Painel; Relatorios por veiculo e por plataforma; CSV de receitas e usos.
+- O banco local passa para a versao 5 (armazens de usos e receitas); os dados da v2.0 sao mantidos. Para voltar a v2.0, use versoes/fenix-garagem-v2.0.html (usos e receitas cadastrados na v2.1 nao aparecem nela).
+
+NOVIDADES DA v2.0
+- Locais de compra: botão lupa ao lado do CNPJ para pesquisar manualmente (além da pesquisa automática). Se falhar, o app explica o motivo: sem conexão, limite de consultas ou CNPJ não encontrado.
+- Para voltar à v1.9, use versoes/fenix-garagem-v1.9.html.
+
+NOVIDADES DA v1.9
+- Locais de compra (Mais -> Locais de compra): postos, autopeças, oficinas, lojas de pneus e distribuidores. Digitando o CNPJ, o app preenche razão social, telefone e endereço (CEP, rua, bairro, cidade, UF) pelo FenixCore (regras 84 e 85); tudo editável.
+- O local pode ser escolhido nos abastecimentos, manutenções, despesas e entradas de peças (atalho "+ Novo"); lançamentos antigos continuam com o nome digitado.
+- Relatórios: preço médio por litro em cada posto (mais barato destacado) e gasto por local. Mapa e telefone em cada local.
+- O banco local passa para a versão 4 (novo armazém de locais); os dados da v1.8 são mantidos. Para voltar à v1.8, use versoes/fenix-garagem-v1.8.html (os locais cadastrados na v1.9 não aparecem nela).
+
+NOVIDADES DA v1.8
+- Placa travada na edição do veículo: só muda ao liberar e confirmar; a placa antiga fica no histórico e no prontuário.
+- Formatos aceitos avisados e validados (PDF, JPG, PNG e WebP); HEIC do iPhone recusado com explicação; ficha de venda avisa quando passa de 6 fotos.
+- Pneus ligados ao estoque de peças: baixa automática ao instalar e devolução ao estoque ao guardar.
+- Para voltar à v1.7, use versoes/fenix-garagem-v1.7.html (placas anteriores e pneus ligados ao estoque não aparecem nela).
+- Estrutura de pastas conforme a regra 78 do Livro: Icon/, MD/, DOC/ e versoes/ (esta só controle interno, não sobe para a raiz do repositório).
+
+NOVIDADES DA v1.7
+- Pneus por veículo: posição, marca, medida, DOT (idade), sulco e km rodados; alertas de idade (5 e 7 anos) e de sulco (3 mm e 1,6 mm); rodízio e calibragem em um toque, com lembrete mensal de calibragem.
+- Custo total de propriedade por veículo (depreciação, juros, combustível/energia, manutenção, impostos, multas...), por mês, por dia e por km; ranking nos Relatórios.
+- Ficha de venda em PDF para o comprador (fotos, preço, histórico sem valores, pneus, documentos).
+- Lembretes configuráveis (antecedência de 7 a 60 dias, vistoria/inspeção, intervalo do aviso de backup).
+- Pontos de restauração automáticos neste aparelho (semanais e antes de restaurar), os 3 mais recentes.
+- O banco local passa para a versão 3 (novo armazém de pneus); os dados da v1.6 são mantidos. Para voltar à v1.6, use versoes/fenix-garagem-v1.6.html (os pneus cadastrados na v1.7 não aparecem nela).
+
+NOVIDADES DA v1.6
+- Correção: o nome (apelido) agora fica na sua conta, na nuvem. Só é pedido no primeiro aparelho; nos demais o app lê da nuvem (a pergunta Onde guardar continua uma vez por aparelho, regra do núcleo).
+- Híbrido, híbrido plug-in e elétrico: recarga em kWh, custo por km combinado e itens de catálogo.
+- Comprovantes (foto/PDF até 8 MB) em abastecimentos, manutenções e despesas, com sincronização.
+- Prontuário do veículo em PDF, com ou sem valores.
+- Histórico do valor FIPE e botão Atualizar.
+
+NOVIDADES DA v1.5
+- Veículo Flex (gasolina/etanol): combustível escolhido a cada abastecimento; km/l sem misturar combustíveis; comparativo gasolina x etanol (regra dos 70%).
+- UF e município em campos próprios (lista de municípios do IBGE); cadastros antigos são separados sozinhos.
+- Previsão de data das manutenções pela média de km por dia.
+- Multas (pontos, vencimento, paga) e Sinistro/acidente (B.O., franquia, ressarcido); alertas de multa.
+- Habilitação (CNH): validade, categoria e alerta no painel.
+- Arquivos dos documentos (até 8 MB) sincronizam pela nuvem, gravados em pedaços de 500 mil caracteres no mesmo caminho dados_pessoais/{uid}/fenix-garagem (não usa Storage; as mesmas regras do Firestore servem).
+
+NOVIDADES DA v1.4
+- Saída protegida (regra 71): perguntar antes de fechar formulário com alterações, Voltar do celular e fechar a aba; Voltar na tela inicial pergunta Sair do app?
+- Máscaras automáticas: placa, RENAVAM, chassi, anos e valores em R$ da aquisição.
+
+NOVIDADES DA v1.3
+- Login por e-mail e senha (e Google, quando a licença liberar), primeiro acesso e tela de abertura no padrão Fênix.
+- Dados sincronizados na nuvem entre aparelhos (Firestore), com indicador de conexão.
+- Tabela FIPE no cadastro do veículo, tema escuro oficial, Sobre, Ajuda com manual e PDF, lembrete de backup.
+- Formulários reorganizados (rótulo acima do campo), inclusive em tela larga.
+
+FIRESTORE
+Os dados ficam em dados_pessoais/{uid}/fenix-garagem/... Publique no Firebase uma regra que permita cada usuário ler e gravar apenas o próprio caminho dados_pessoais/{uid}/**.
+Arquivos de documentos acima de 8 MB ficam só no aparelho; use o backup. Atenção: arquivos na nuvem consomem a cota do Firestore (leituras/gravações/armazenamento).
+
+SE O NÚCLEO NÃO CARREGAR
+A tela de login oferece "Abrir só neste aparelho" (sem nuvem).
+
+VERSÃO DE VOLTA: v1.4 (versoes/fenix-garagem-v1.4.html).
