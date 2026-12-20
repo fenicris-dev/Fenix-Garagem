@@ -1,4 +1,4 @@
-FÊNIX | GARAGEM — v2.6 (19/12/2026)
+FÊNIX | GARAGEM — v2.7 (20/12/2026)
 Aplicativo pessoal de controle de veículos por placa. Segue o Livro das Regras v6.8 e o FenixCore v6.8.
 
 COMO PUBLICAR
@@ -11,7 +11,13 @@ index.html, manifest.json, sw.js, LEIAME.txt  -> raiz
 Icon/      -> ícones do app (oficial do Garagem)
 MD/        -> manual em Markdown (com os prints)
 DOC/       -> manual em PDF
-versoes/   -> cópia com a versão no nome (fenix-garagem-v2.6.html), histórico
+versoes/   -> cópia com a versão no nome (fenix-garagem-v2.7.html), histórico
+
+NOVIDADES DA v2.7
+- Nota fiscal nas compras (abastecimento, manutencao, despesa e entrada de peca): tipo, chave de acesso de 44 digitos com conferencia do digito verificador, numero, serie, protocolo de autorizacao e emissao. A chave preenche numero, serie e tipo e reconhece o local pelo CNPJ.
+- Mais > Notas fiscais: lista de todas as notas, copiar chave, consulta no portal da NF-e e CSV.
+- Categorias proprias em Pecas, Despesas, Locais de compra e Documentos (opcao "Nova categoria"), guardadas na configuracao e sincronizadas. Mais > Minhas categorias para ver e excluir.
+- Nenhuma mudanca de estrutura no banco local (continua na versao 6).
 
 NOVIDADES DA v2.6
 - Veiculo flex no painel do veiculo: litros, R$ e % de gasolina e de etanol; km/l e custo por km so com gasolina, so com etanol e misto (medido por ciclo, de um tanque cheio ao proximo); estimativa do km/l de cada combustivel pela mistura (minimos quadrados); autonomia por proporcao; simulador de mistura (inclui a proporcao invertida).
