@@ -1,4 +1,4 @@
-FÊNIX | GARAGEM — v2.7 (20/12/2026)
+FÊNIX | GARAGEM — v2.8 (21/12/2026)
 Aplicativo pessoal de controle de veículos por placa. Segue o Livro das Regras v6.8 e o FenixCore v6.8.
 
 COMO PUBLICAR
@@ -11,7 +11,13 @@ index.html, manifest.json, sw.js, LEIAME.txt  -> raiz
 Icon/      -> ícones do app (oficial do Garagem)
 MD/        -> manual em Markdown (com os prints)
 DOC/       -> manual em PDF
-versoes/   -> cópia com a versão no nome (fenix-garagem-v2.7.html), histórico
+versoes/   -> cópia com a versão no nome (fenix-garagem-v2.8.html), histórico
+
+NOVIDADES DA v2.8
+- Mais > Ferramentas: banco de ferramentas da garagem/oficina (nome, categoria propria, marca, quantidade, valor, local de compra, nota fiscal, onde fica guardada). Nao ficam ligadas a veiculo nem a compartimento.
+- Emprestimos (inclusive parte da quantidade) com quem, telefone, data, prazo e motivo; devolucao com condicao; lembrete pelo WhatsApp; alertas de atraso, de prazo proximo e de emprestimo antigo sem prazo.
+- Baixa (perdida, quebrada, vendida, doada) e reativacao, historico por ferramenta, conferencia do inventario, busca, filtros, valor do acervo e CSV.
+- Banco local passa para a versao 7 (nova tabela "ferramentas"); a atualizacao e automatica e nao apaga nada.
 
 NOVIDADES DA v2.7
 - Nota fiscal nas compras (abastecimento, manutencao, despesa e entrada de peca): tipo, chave de acesso de 44 digitos com conferencia do digito verificador, numero, serie, protocolo de autorizacao e emissao. A chave preenche numero, serie e tipo e reconhece o local pelo CNPJ.
