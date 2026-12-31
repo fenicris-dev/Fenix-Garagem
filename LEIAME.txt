@@ -1,4 +1,4 @@
-FÊNIX | GARAGEM — v2.9 (21/12/2026)
+FÊNIX | GARAGEM — v3.2 (31/12/2026)
 Aplicativo pessoal de controle de veículos por placa. Segue o Livro das Regras v6.8 e o FenixCore v6.8.
 
 COMO PUBLICAR
@@ -11,7 +11,25 @@ index.html, manifest.json, sw.js, LEIAME.txt  -> raiz
 Icon/      -> ícones do app (oficial do Garagem)
 MD/        -> manual em Markdown (com os prints)
 DOC/       -> manual em PDF
-versoes/   -> cópia com a versão no nome (fenix-garagem-v2.9.html), histórico
+versoes/   -> cópia com a versão no nome (fenix-garagem-v3.2.html), histórico
+
+NOVIDADES DA v3.2
+- Reposicao de pecas: pecas que se gastam (pneu, relacao, pastilhas, bateria...) com valor aproximado e duracao em km, em meses ou nos dois (vale o que vier primeiro). Cada peca tem a sua caixa: o app calcula o devido ate hoje, o guardado e o que falta guardar; o que nao foi guardado acumula para o dia seguinte.
+- Botao "Troquei / comprei": lanca a compra (manutencao ou peca do estoque), retira da caixa da peca (saldo pode ficar negativo e entra no proximo ciclo), reinicia a contagem, atualiza o valor e registra quanto a peca durou.
+- Previsao de troca, reserva mensal, reposicao por km, km por dia (medio ou informado) e alertas de quanto guardar e de fim de vida.
+- Banco local passa para a versao 8 (nova tabela "reposicao"); a atualizacao e automatica e nao apaga nada.
+
+NOVIDADES DA v3.1
+- Seguro: informe a mensalidade, o numero de mensalidades e a adesao como parcela zero (ou marque que a adesao ja e a 1a mensalidade); o total sai da conta, ou o contrario. A adesao e diluida pelos dias de vigencia.
+- Pecas do estoque usadas em manutencao somam sozinhas nas despesas (custo unitario); o campo Custo da manutencao fica so para mao de obra e outros itens. Manutencoes antigas nao mudam.
+- Vida das pecas: vida util prevista (km) no cadastro da peca; cartao "Vida das pecas" no veiculo com km rodado ate a troca, custo por km real e % do previsto; alerta quando passa de 90% da vida prevista.
+- Nenhuma mudanca de estrutura no banco local (continua na versao 7).
+
+NOVIDADES DA v3.0
+- Seguro: valor de entrada/adesao (data e "ja paga"), lancado como primeiro pagamento sem contar como parcela; as parcelas dividem o restante.
+- Seguro: franquia em valor fixo, percentual do valor do veiculo ou "o que for maior" (percentual x minimo); o app calcula a franquia efetiva (ex.: 10% de R$ 10.000 = R$ 1.000, minimo R$ 1.200 -> R$ 1.200).
+- Correcao: pecas do estoque usadas no veiculo (Uso proprio) agora entram nas despesas do mes, resultado, relatorios e custo por km. A saida guarda o custo unitario; saidas antigas usam o ultimo custo de entrada.
+- Nenhuma mudanca de estrutura no banco local (continua na versao 7).
 
 NOVIDADES DA v2.9
 - Ferramentas: lista "A comprar" (Quero comprar). Prioridade, quantidade, valor estimado, prazo e motivo; cada item vira alerta ate a compra (vermelho se prioridade alta ou prazo vencido).
